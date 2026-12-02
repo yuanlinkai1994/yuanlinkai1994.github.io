@@ -3,55 +3,34 @@ import Layout from '../layouts/Layout.astro';
 
 const stats = [
   { value: '200万+', label: '月均 GMV' },
-  { value: '+1万', label: '私域用户' },
+  { value: '+1万', label: '私域用户', note: '半年增长' },
   { value: '+25%', label: '复购率' },
-  { value: '2千 → 3万+', label: '微博粉丝' },
+  { value: '2千 → 3万+', label: '微博粉丝', note: '6 个月增长' },
   { value: '250万+', label: '单篇最高阅读' },
 ];
 
-const jobs = [
-  {
-    company: '江西胜龙牛业集团',
-    role: '新媒体运营',
-    period: '2023.03 — 2026.02',
-    points: [
-      '线上 0 → 月均 GMV 200万+；私域半年 +1万，复购 +25%',
-      '年营收 5.09 亿 · 全国 500+ 专卖店',
-    ],
-  },
-  {
-    company: '广州市梦乐数码',
-    role: '新媒体运营',
-    period: '2020.10 — 2022.11',
-    points: [
-      '微博 6 个月粉丝 2千 → 3万+，单篇最高 250万+',
-      'IP「派乐奇童」· 303 家门店',
-    ],
-  },
-  {
-    company: '广州盈都体育',
-    role: '新媒体运营',
-    period: '2019.04 — 2020.09',
-    points: [
-      '服务 WUCHANZ，活动推文平均 2万+，最高 3.8万+',
-      '港资乙方 · 多品牌内容运营',
-    ],
-  },
+const services = [
+  { no: '01', title: 'AI 新媒体运营', body: '账号搭建、日常运营、数据复盘，全程交给 AI 员工。' },
+  { no: '02', title: 'AI 内容生产', body: '选题、撰写、排版、配图，批量产出可直接发布的内容。' },
+  { no: '03', title: 'AI 短视频矩阵', body: '脚本、剪辑、发布、矩阵分发，一套流程跑通多平台。' },
+  { no: '04', title: 'AI 私域运营', body: '社群、触达、复购跟进，把用户留下来、再买一次。' },
+  { no: '05', title: 'AI 广告投放', body: '素材、定向、投放、优化，投放效果每天都能算清楚。' },
+  { no: '06', title: 'AI 品牌策划', body: '定位、传播、活动策划，让品牌信息落到每一次执行。' },
 ];
 
-const works = [
+const cases = [
   {
     img: '/images/work-elevator.webp',
     alt: '城市夜景巨型广告屏',
-    tag: '胜龙牛业 · 2025',
+    tag: '农业食品品牌 · 2025',
     title: '千万级梯媒投放',
-    body: '覆盖广深核心商圈。',
+    body: '覆盖广州、深圳核心商圈。',
     result: '千万级投放',
   },
   {
     img: '/images/work-beef.jpg',
     alt: '生鲜门店牛肉专柜',
-    tag: '胜龙牛业 · 2024',
+    tag: '农业食品品牌 · 2024',
     title: '线上 / 线下渠道突破',
     body: '门店标准化 + 短视频矩阵。',
     result: '月均 GMV 200万+',
@@ -59,162 +38,142 @@ const works = [
   {
     img: '/images/work-strategy.jpg',
     alt: '会议室战略讨论',
-    tag: '胜龙牛业 · 2024',
-    title: '心胜咨询战略合作',
-    body: '品牌传播落地。',
-    result: '企业战略重构',
+    tag: '企业战略 · 2024',
+    title: '企业战略传播落地',
+    body: '战略重构，传播先行。',
+    result: '品牌传播落地',
   },
   {
     img: '/images/work-anime.jpg',
     alt: '动漫插画群像',
-    tag: '梦乐数码 · 2021',
-    title: '漫画征集 · 市级银奖',
-    body: '作品参赛获奖。',
+    tag: '动漫 IP 品牌 · 2021',
+    title: '动漫 IP 活动',
+    body: '漫画征集活动，作品参赛。',
     result: '市级银奖',
   },
   {
     img: '/images/work-zongzi.jpg',
     alt: '粽子，端午传统美食',
-    tag: '盈都体育 · 2020',
-    title: 'MFGATEL 端午节活动',
+    tag: '运动品牌 · 2020',
+    title: '节日营销活动',
     body: '端午线上活动策划。',
     result: '阅读量 3.8万+',
   },
   {
     img: '/images/work-fitness.jpg',
     alt: '健身房哑铃训练',
-    tag: '盈都体育 · 2019',
-    title: 'WUCHANZ 品牌运营',
-    body: '公众号内容运营。',
+    tag: '运动品牌 · 2019',
+    title: '品牌内容运营',
+    body: '公众号内容，双线推进。',
     result: '活动推文平均 20000+',
   },
 ];
 
-const skills = [
-  '新媒体运营', '公众号运营', '视频号', '抖音', '账号搭建',
-  '选题策划', '编辑', '内容撰写', 'Photoshop（精通）', '英语（熟练）',
+const steps = [
+  { no: '1', title: '需求沟通', body: '聊清楚目标、预算和交付标准。' },
+  { no: '2', title: 'AI 员工上岗', body: '匹配岗位的 AI 员工，直接开始工作。' },
+  { no: '3', title: '项目交付', body: '按约定交付内容、投放与数据。' },
+  { no: '4', title: '数据复盘', body: '看结果，调打法，再跑下一轮。' },
 ];
 ---
 
 <Layout
-  title="路文雄 — 新媒体运营"
-  description="路文雄（James / Yuanlinkai），6.5 年新媒体运营经验，5 年团队管理，从 0 到 1 搭建新媒体体系与内容团队。"
+  title="牛大力AI员工有限公司 — AI 员工，帮企业把项目做完"
+  description="牛大力AI员工有限公司：为企业提供能直接上岗的 AI 员工，完成新媒体、内容、投放、私域等项目。"
 >
   <!-- Hero：全宽大图 -->
   <section class="hero bleed">
-    <img class="hero-img" src="/images/hero.jpg" alt="短视频创作场景" fetchpriority="high" />
+    <img class="hero-img" src="/images/hero.jpg" alt="AI 员工创作场景" fetchpriority="high" />
     <div class="hero-shade"></div>
     <div class="hero-inner">
-      <p class="eyebrow eyebrow-light">新媒体运营 · 广州</p>
-      <h1>路文雄</h1>
-      <p class="hero-sub">从 0 到 1，<br />搭建新媒体体系。</p>
-      <p class="hero-meta">6.5 年经验 · 5 年团队管理</p>
+      <p class="eyebrow eyebrow-light">牛大力AI员工有限公司</p>
+      <h1>AI 员工，<br />帮企业把项目做完。</h1>
+      <p class="hero-sub">能直接上岗的 AI 员工，做新媒体、内容、投放、私域。</p>
       <p class="hero-cta">
-        <a class="btn btn-light" href="#works">查看作品</a>
-        <a class="btn btn-ghost" href="#contact">联系我</a>
+        <a class="btn btn-light" href="#cases">查看案例</a>
+        <a class="btn btn-ghost" href="#services">了解服务</a>
       </p>
     </div>
   </section>
 
-  <!-- 核心数据 -->
-  <section class="stats" aria-label="核心业绩数据">
+  <!-- 案例数据 -->
+  <section class="stats" aria-label="案例数据">
     {stats.map((s) => (
       <div class="stat">
         <p class="stat-value">{s.value}</p>
         <p class="stat-label">{s.label}</p>
+        {s.note && <p class="stat-note">{s.note}</p>}
       </div>
     ))}
   </section>
 
-  <!-- 关于：一句话 + 3 个词 -->
-  <section id="about" class="section section-soft bleed">
+  <!-- 服务 / AI 员工岗位 -->
+  <section id="services" class="section section-soft bleed">
     <div class="inner">
-      <p class="eyebrow">关于我</p>
-      <h2>结果，要算得清。</h2>
-      <div class="chips">
-        <span class="chip">从 0 到 1 搭建体系</span>
-        <span class="chip">全域操盘</span>
-        <span class="chip">KOL / KOC 矩阵</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 工作经历：时间线 -->
-  <section id="experience" class="section">
-    <p class="eyebrow">工作经历</p>
-    <h2>6.5 年，三段经历。</h2>
-    <div class="timeline">
-      {jobs.map((job) => (
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>{job.company}</h3>
-              <p class="job-role">{job.role}</p>
-            </div>
-            <p class="job-period">{job.period}</p>
-          </div>
-          <ul>
-            {job.points.map((p) => <li>{p}</li>)}
-          </ul>
-        </article>
-      ))}
-    </div>
-  </section>
-
-  <!-- 作品：图片网格 -->
-  <section id="works" class="section section-soft bleed">
-    <div class="inner">
-      <p class="eyebrow">作品</p>
-      <h2>做过的事，都有数字。</h2>
-      <div class="grid-2">
-        {works.map((w) => (
-          <article class="card work-card">
-            <img class="work-img" src={w.img} alt={w.alt} loading="lazy" />
-            <div class="work-body">
-              <p class="work-tag">{w.tag}</p>
-              <h3>{w.title}</h3>
-              <p class="work-desc">{w.body}</p>
-              <p class="work-result">{w.result}</p>
-            </div>
+      <p class="eyebrow">服务</p>
+      <h2>一个 AI 员工，<br />一个岗位。</h2>
+      <div class="grid-3">
+        {services.map((s) => (
+          <article class="card service-card">
+            <p class="service-no">{s.no}</p>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
           </article>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- 技能：只有 chips -->
-  <section class="section">
-    <p class="eyebrow">技能</p>
-    <h2>会的，都在日常用。</h2>
-    <div class="chips chips-dark">
-      {skills.map((s) => <span class="chip">{s}</span>)}
+  <!-- 案例 -->
+  <section id="cases" class="section">
+    <p class="eyebrow">案例</p>
+    <h2>做完的项目，<br />都有数字可以交代。</h2>
+    <div class="grid-2">
+      {cases.map((c) => (
+        <article class="card work-card">
+          <img class="work-img" src={c.img} alt={c.alt} loading="lazy" />
+          <div class="work-body">
+            <p class="work-tag">{c.tag}</p>
+            <h3>{c.title}</h3>
+            <p class="work-desc">{c.body}</p>
+            <p class="work-result">{c.result}</p>
+          </div>
+        </article>
+      ))}
     </div>
   </section>
 
-  <!-- 教育：一行小字 -->
-  <section class="section section-soft bleed">
+  <!-- 合作流程 -->
+  <section id="process" class="section section-soft bleed">
     <div class="inner">
-      <p class="eyebrow">教育</p>
-      <p class="edu">私立华联 · 计算机科学与技术 · 大专 2012 — 2015</p>
-      <p class="edu-sub">华南大学生创意营销大赛一等奖 · 信息技术应用培训单科证书 · 微机安装与维护证书</p>
+      <p class="eyebrow">合作流程</p>
+      <h2>四步，开始合作。</h2>
+      <div class="grid-4">
+        {steps.map((s) => (
+          <article class="card step-card">
+            <p class="step-no">{s.no}</p>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
 
-  <!-- 博客入口 -->
+  <!-- 洞察入口 -->
   <section class="section blog-strip">
-    <p class="eyebrow">博客</p>
-    <h2>写点东西。</h2>
-    <p><a href="/blog/">去博客看看 →</a></p>
+    <p class="eyebrow">洞察</p>
+    <h2>关于 AI 员工、内容与增长。</h2>
+    <p><a href="/blog/">去看看 →</a></p>
   </section>
 
   <!-- 联系 -->
   <section id="contact" class="contact bleed">
-    <p class="eyebrow eyebrow-light">联系我</p>
-    <h2>聊聊你的品牌。</h2>
-    <p class="contact-note">新媒体运营 · 全职 · 广州 · 月内到岗</p>
-    <p class="contact-links">
-      <a href="mailto:1272527899@qq.com">1272527899@qq.com</a>
-      <a href="https://github.com/yuanlinkai1994" target="_blank" rel="noopener">GitHub →</a>
+    <p class="eyebrow eyebrow-light">联系我们</p>
+    <h2>商务合作，<br />欢迎联系。</h2>
+    <p class="contact-note">合作邮箱即将公布，敬请留意。</p>
+    <p class="contact-cta">
+      <span class="btn btn-light btn-disabled">咨询合作（联系方式即将公布）</span>
     </p>
   </section>
 </Layout>
@@ -251,23 +210,17 @@ const skills = [
   .hero-inner { position: relative; z-index: 1; max-width: 760px; }
   .eyebrow-light { color: rgba(245,245,247,0.75); }
   .hero h1 {
-    font-size: 4.5rem;
+    font-size: 4rem;
     letter-spacing: -0.03em;
     margin-bottom: 1rem;
     text-shadow: 0 2px 24px rgba(0,0,0,0.45);
   }
   .hero-sub {
-    font-size: 2.5rem;
-    line-height: 1.2;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin: 0 0 1.25rem;
-    text-shadow: 0 2px 24px rgba(0,0,0,0.45);
-  }
-  .hero-meta {
-    color: rgba(245,245,247,0.85);
-    font-size: 1rem;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    color: rgba(245,245,247,0.9);
     margin: 0 0 2rem;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.45);
   }
   .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin: 0; }
   .btn {
@@ -282,6 +235,7 @@ const skills = [
   .btn-light:hover { background: #0077ed; }
   .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,0.6); }
   .btn-ghost:hover { border-color: #fff; }
+  .btn-disabled { opacity: 0.65; cursor: default; }
 
   /* —— 数据条 —— */
   .stats {
@@ -293,6 +247,7 @@ const skills = [
   }
   .stat-value { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 0.25rem; }
   .stat-label { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .stat-note { color: var(--muted); font-size: 0.85rem; margin: 0.25rem 0 0; }
 
   /* —— 通用区块 —— */
   .section { padding: 4.5rem 0; }
@@ -301,32 +256,20 @@ const skills = [
   .section h2 { margin-bottom: 1rem; }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
 
-  /* —— 技能 chips —— */
-  .chips { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
-  .chip {
-    background: #fff;
-    border-radius: 999px;
-    padding: 0.6rem 1.25rem;
-    font-size: 0.95rem;
-    font-weight: 500;
+  /* —— 服务卡片 —— */
+  .service-no, .step-no {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin: 0 0 0.75rem;
   }
-  .chips-dark .chip { background: var(--soft); }
+  .service-card, .step-card { background: #fff; }
 
-  /* —— 时间线 —— */
-  .timeline { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1.25rem; }
-  .job {
-    background: var(--soft);
-    border-radius: 18px;
-    padding: 1.75rem 2rem;
-  }
-  .job-head { display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
-  .job-role { color: var(--muted); margin: 0.25rem 0 0; }
-  .job-period { color: var(--muted); font-size: 0.95rem; margin: 0; white-space: nowrap; }
-  .job ul { margin: 0.75rem 0 0; padding-left: 1.25rem; color: #424245; }
-  .job li { margin: 0.35rem 0; }
-
-  /* —— 作品卡片：16:9 图区 —— */
+  /* —— 案例卡片：16:9 图区 —— */
   .work-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
   .work-img {
     width: 100%;
@@ -346,10 +289,6 @@ const skills = [
     font-size: 1.1rem;
   }
 
-  /* —— 教育：一行小字 —— */
-  .edu { font-size: 1.15rem; font-weight: 600; margin: 0; }
-  .edu-sub { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
-
   .blog-strip p:last-child { margin-bottom: 0; }
 
   /* —— 联系区 —— */
@@ -362,20 +301,20 @@ const skills = [
   }
   .contact h2 { font-size: 2.5rem; }
   .contact-note { color: #a1a1a6; margin: 1rem 0 2rem; }
-  .contact-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin: 0; }
-  .contact-links a { color: #2997ff; font-size: 1.1rem; }
+  .contact-cta { margin: 0; }
 
   @media (max-width: 834px) {
     .stats { grid-template-columns: repeat(2, 1fr); }
-    .grid-2 { grid-template-columns: 1fr; }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 734px) {
     .hero { min-height: 480px; padding: 4rem 22px 3.5rem; }
-    .hero h1 { font-size: 3rem; }
-    .hero-sub { font-size: 1.75rem; }
+    .hero h1 { font-size: 2.75rem; }
     .stats { grid-template-columns: 1fr 1fr; gap: 1.25rem; padding: 2.5rem 0; }
     .stat-value { font-size: 1.5rem; }
     .section { padding: 3rem 0; }
+    .grid-4 { grid-template-columns: 1fr; }
     .contact h2 { font-size: 1.9rem; }
   }
 </style>

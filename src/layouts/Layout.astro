@@ -3,7 +3,7 @@ interface Props {
   title?: string;
   description?: string;
 }
-const { title = '路文雄 — 新媒体运营', description = '路文雄（James / Yuanlinkai），6.5 年新媒体运营经验，从 0 到 1 搭建新媒体体系与内容团队。' } = Astro.props;
+const { title = '牛大力AI员工有限公司 — AI 员工，帮企业把项目做完', description = '牛大力AI员工有限公司：为企业提供能直接上岗的 AI 员工，完成新媒体、内容、投放、私域等项目。' } = Astro.props;
 ---
 
 <!doctype html>
@@ -120,12 +120,12 @@ const { title = '路文雄 — 新媒体运营', description = '路文雄（Jame
   <body>
     <header>
       <nav>
-        <a class="brand" href="/">路文雄</a>
+        <a class="brand" href="/">牛大力AI员工</a>
         <span class="spacer"></span>
-        <a class="hide-mobile" href="/#about">关于</a>
-        <a class="hide-mobile" href="/#experience">经历</a>
-        <a class="hide-mobile" href="/#works">作品</a>
-        <a href="/blog/">博客</a>
+        <a class="hide-mobile" href="/#services">服务</a>
+        <a class="hide-mobile" href="/#cases">案例</a>
+        <a class="hide-mobile" href="/#process">流程</a>
+        <a href="/blog/">洞察</a>
         <a href="/#contact">联系</a>
       </nav>
     </header>
@@ -133,8 +133,7 @@ const { title = '路文雄 — 新媒体运营', description = '路文雄（Jame
       <slot />
     </main>
     <footer>
-      © 路文雄 · Yuanlinkai / James · 用 Astro 构建 · 部署于 GitHub Pages<br />
-      <a href="https://github.com/yuanlinkai1994" target="_blank" rel="noopener">GitHub</a>
+      © 牛大力AI员工有限公司 · 用 Astro 构建 · 部署于 GitHub Pages
     </footer>
   </body>
 </html>
